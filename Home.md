@@ -1,0 +1,54 @@
+# GlycoRDF
+
+GlycoRDF is a standard representation for storing Glycomcis data (glycan structures, publication information, biological source information, experimental data) in RDF. The RDF language is defined by an OWL ontology and documented in the ontology and generated WORD files. The repository also contains source code for the generation of RDF data for glycomics databases.
+
+## Current version of GlycoRDF
+
+Ontology: https://github.com/ReneRanzinger/GlycoRDF/blob/master/ontology/glycan.owl
+
+Documentation: https://github.com/ReneRanzinger/GlycoRDF/blob/master/ontology/documentation.docx
+
+## List of developers
+The following table contains the people involved in the development of the standard ontology.
+
+<table>
+  <tr><th>Name</th>		<th>Institution</th></tr>
+<tr><td>Rene Ranzinger</td>		<td>Complex Carbohydrate Research Center, University of Georgia</td></tr>
+<tr><td>Kiyoko F. Aoki-Kinoshita</td>		<td>Faculty of Engineering, Soka University</td></tr>
+<tr><td>Matthew P. Campbell</td>		<td>Biomolecular Frontiers Research Centre, Macquarie University</td></tr>
+<tr><td>Shin Kawano</td>		<td>Database Center for Life Science, Research Organization of Information and Systems</td></tr>
+<tr><td>Thomas Lütteke</td>		<td>Institute of Veterinary Physiology and Biochemistry, Justus-Liebig-University Giessen</td></tr>
+<tr><td>Shujiro Okuda</td>		<td>Niigata University Graduate School of Medical and Dental Sciences</td></tr>
+<tr><td>Hiromichi Sawaki</td>		<td>Research Center for Medical Glycoscience, National Institute of Advanced Industrial Science and Technology</td></tr>
+<tr><td>Philip Toukach</td>		<td>N.D. Zelinsky Institute of Organic Chemistry</td></tr>
+<tr><td>Issaku Yamada</td>		<td>Laboratory of Glyco-organic Chemistry, The Noguchi Institute</td></tr>
+</table>
+
+## List of databases
+The following table show the databases and online resources providing their glycan information in GlycoRDF format.
+
+<table>
+  <tr><th>Database</th> <th>List of data types</th> <th>Documentation</th> <th>Example</th></tr>
+  <tr><td>CSDB</td> <td>
+- Glycan<br/>
+- Sequence (GlycoCT, CSDB, CarbBank)<br/>
+- Aglycon<br/>
+- Polymerization frame positioning<br/>
+- Cross references<br/>
+- Biological annotation (taxon, strain)<br/>
+- Bibliographic annotation (incl. abstracts)<br/>
+- NMR spectra,assignment, experimental conditions<br/>
+- Composition<br/>
+- Analytical methods involved
+</td><td>CSDB documentation</td> <td><a href="http://csdb.glycoscience.ru/integration/make_rdf.php?id_list=1&mode=structure&db=bacterial&format=turtle">Single structure</a></td></tr>
+
+  <tr><td>GlycomeDB</td> <td>
+- Glycan<br/>
+- Sequence (GlycoCT, GlydeII, LINUCS, CarbBank)<br/>
+- Image (cfg, oxford, iupac) in png and svg<br/>
+- Cross references<br/>
+- Biological annotation (taxon)<br/>
+- Composition
+</td><td>GlycomeDB documentation</td> <td><a href="http://rdf.glycome-db.org/glycan/13">Single structure</a></td></tr>
+
+</table>
