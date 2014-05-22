@@ -61,4 +61,16 @@ Monosaccharide properties and notation, including:<br/>
 - Absolute Configuration (D/L)<br/>
 - Alias names (GlycoCT, CSDB, CarbBank, Linucs, LinearCode, PDB, etc.)
 </td><td><a href="http://www.monosaccharidedb.org/rdf/about.action">Documentation (in development)</a></td> <td><a href="http://www.monosaccharidedb.org/rdf/monosaccharide.action?name=a-dgro-dgal-NON-2:6|1:a|2:keto|3:d||%285d:1%29n-acetyl&scheme=msdb">Single structure</a></td></tr>
+
+  <tr><td>UniCarbKB</td> <td>
+- Glycan<br/>
+- Sequence (GlycoCT, IUPAC)<br/>
+- Image (cfg, oxford, iupac) in png and svg<br/>
+- Biological annotation (taxon)<br/>
+- Composition<br/>
+- Glycoprotein information (global and site-specific)<br/>
+- UniProt cross-references<br/>
+- Bibliographic annotation<br/>
+- Reported analytical methods<br/>
+</td><td><a href="">Documentation (in development)</a></td> <td><a href="">SPARQL EndPoint and Interface (soon)</a></td></tr>
 </table>
