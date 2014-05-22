@@ -51,4 +51,14 @@ The following table show the databases and online resources providing their glyc
 - Composition
 </td><td><a href="https://github.com/ReneRanzinger/GlycoRDF/wiki/GlycomeDB-documentation">GlycomeDB documentation</a></td> <td><a href="http://rdf.glycome-db.org/glycan/13">Single structure</a></td></tr>
 
+  <tr><td>MonosaccharideDB</td> <td>
+Monosaccharide properties and notation, including:<br/>
+- Size<br/>
+- Stereochemistry<br/>
+- Ring type<br/>
+- Core modifications<br/>
+- Substituents<br/>
+- Absolute Configuration (D/L)<br/>
+- Alias names (GlycoCT, CSDB, CarbBank, Linucs, LinearCode, PDB, etc.)
+</td><td><a href="http://www.monosaccharidedb.org/rdf/about.action">Documentation (in development)</a></td> <td><a href="http://www.monosaccharidedb.org/rdf/monosaccharide.action?name=a-dgro-dgal-NON-2:6|1:a|2:keto|3:d||%285d:1%29n-acetyl&scheme=msdb">Single structure</a></td></tr>
 </table>
