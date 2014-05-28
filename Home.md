@@ -49,7 +49,9 @@ The following table show the databases and online resources providing their glyc
 - Cross references<br/>
 - Biological annotation (taxon)<br/>
 - Composition
-</td><td><a href="https://github.com/ReneRanzinger/GlycoRDF/wiki/GlycomeDB-documentation">GlycomeDB documentation</a></td> <td><a href="http://rdf.glycome-db.org/glycan/13">Single structure</a></td></tr>
+</td><td><a href="https://github.com/ReneRanzinger/GlycoRDF/wiki/GlycomeDB-documentation">GlycomeDB documentation</a></td> <td><a href="http://rdf.glycome-db.org/glycan/13">Single structure</a><p/>
+<a href="http://glycome-db.org/downloads/glycomedb.rdf.zip">All in one archive</a>
+</td></tr>
 
   <tr><td>MonosaccharideDB</td> <td>
 Monosaccharide properties and notation, including:<br/>
