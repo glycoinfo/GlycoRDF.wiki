@@ -75,4 +75,17 @@ Monosaccharide properties and notation, including:<br/>
 - Bibliographic annotation<br/>
 - Reported analytical methods<br/>
 </td><td><a href="UniCarbKB---RDF">Documentation (in development)</a></td> <td><a href="">SPARQL EndPoint and Interface (soon)</a></td></tr>
+
+   <tr><td>GlycoNAVI</td> <td>
+- Glycan<br/>
+- Chemical Synthetic Reaction<br/>
+- Image (atomic) in png and/or svg<br/>
+- Carbohydrate Interaction Information (STD-NMR)<br/>
+- Small Molecule (solvent for analysis)<br/>
+- Conformer<br/>
+- TLC, Melting Point, Optical Rotation<br/>
+- NMR data<br/>
+- Proportion of Anomeric Isomers<br/>
+</td><td><a href="http://ws.glyconavi.org/WebTool/rdf.php">Documentation (in development)</a></td> <td><a href="http://rdf.glyconavi.org/Entities/mol/N-0000-000159&amp;format=xml">Single structure</a></td></tr>
+
 </table>
