@@ -90,9 +90,14 @@ Monosaccharide properties and notation, including:<br/>
 
    <tr><td>GlycoEpitope</td> <td>
 - Epitope<br/>
+-- name, identifier, carbohydrate structure, species or tis-sues expressing the epitope, and other related information <br/>
 - Antibody<br/>
+-- name, identifier, carbohydrate structure, species or tis-sues expressing the epitope, and other related information<br/>
 - Glycoprotein<br/>
+-- N-glycan or O-glycan, the glycosylation sites, epitope attachment sites, and other gene sequence related information<br/>
 - Glycolipid<br/>
+-- name, aliases, classification of the glycolipid, the sequence, carbohydrate composition, etc<br/>
 - Enzyme<br/>
+-- enzymes involved in the synthesis and degradation of the epitope, catalysis reaction, EC number, and other gene sequence information<br/>
 </td><td><a href="http://www.glycoepitope.jp/">Documentation (in development)</a></td> <td><a href="http://www.glycoepitope.jp/epitopes/1.ttl">Single structure</a></td></tr>
 </table>
