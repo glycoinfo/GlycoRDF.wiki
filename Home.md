@@ -88,4 +88,11 @@ Monosaccharide properties and notation, including:<br/>
 - Proportion of Anomeric Isomers<br/>
 </td><td><a href="http://ws.glyconavi.org/WebTool/rdf.php">Documentation (in development)</a></td> <td><a href="http://rdf.glyconavi.org/Entities/mol/N-0000-000159&amp;format=xml">Single structure</a></td></tr>
 
+   <tr><td>GlycoEpitope</td> <td>
+- Epitope<br/>
+- Antibody<br/>
+- Glycoprotein<br/>
+- Glycolipid<br/>
+- Enzyme<br/>
+</td><td><a href="http://www.glycoepitope.jp/">Documentation (in development)</a></td> <td><a href="http://www.glycoepitope.jp/epitopes/1.ttl">Single structure</a></td></tr>
 </table>
