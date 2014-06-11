@@ -1,5 +1,5 @@
-# GlycoProtDB RDF
-http://jcggdb.jp/rcmg/gpdb/GiDetail?gproId= {glycoprot id}.rdf
+##  Single structure RDF file
+URL pattern : http://jcggdb.jp/rcmg/gpdb/GiDetail?gproId= {glycoprot id}.rdf
 
-example</br>
+example<br/>
 http://jcggdb.jp/rcmg/gpdb/GiDetail?gproId=GPMMU00001318.rdf
