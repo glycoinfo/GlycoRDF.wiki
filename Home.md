@@ -20,6 +20,7 @@ The following table contains the people involved in the development of the stand
 <tr><td>Thomas Lütteke</td>		<td>Institute of Veterinary Physiology and Biochemistry, Justus-Liebig-University Giessen</td></tr>
 <tr><td>Shujiro Okuda</td>		<td>Niigata University Graduate School of Medical and Dental Sciences</td></tr>
 <tr><td>Hiromichi Sawaki</td>		<td>Research Center for Medical Glycoscience, National Institute of Advanced Industrial Science and Technology</td></tr>
+<tr><td>Daisuke Shinmachi</td>		<td>Faculty of Engineering, Soka University</td></tr>
 <tr><td>Philip Toukach</td>		<td>N.D. Zelinsky Institute of Organic Chemistry</td></tr>
 <tr><td>Issaku Yamada</td>		<td>Laboratory of Glyco-organic Chemistry, The Noguchi Institute</td></tr>
 </table>
