@@ -108,7 +108,7 @@ Monosaccharide properties and notation, including:<br/>
 - Cross references of Protein<br/> 
 
 
-</td><td><a href="https://github.com/ReneRanzinger/GlycoRDF/wiki/GlycoProtDB-RDF">Documentation (in development)</a></td> 
+</td><td><a href="https://github.com/ReneRanzinger/GlycoRDF/wiki/GlycoProtDB-documentation">Documentation (in development)</a></td> 
 <td><a href="http://jcggdb.jp/rcmg/gpdb/GiDetail?gproId=GPMMU00001318.rdf">Single structure</a></td></tr>
 
 </table>
