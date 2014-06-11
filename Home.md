@@ -94,5 +94,5 @@ Monosaccharide properties and notation, including:<br/>
 - Glycoprotein: N-glycan or O-glycan, the glycosylation sites, epitope attachment sites, and other gene sequence related information<br/>
 - Glycolipid: name, aliases, classification of the glycolipid, the sequence, carbohydrate composition, etc<br/>
 - Enzyme: enzymes involved in the synthesis and degradation of the epitope, catalysis reaction, EC number, and other gene sequence information<br/>
-</td><td><a href="http://www.glycoepitope.jp/">Documentation (in development)</a></td> <td><a href="http://www.glycoepitope.jp/epitopes/1.ttl">Single structure</a></td></tr>
+</td><td><a href="https://github.com/ReneRanzinger/GlycoRDF/wiki/GlycoEpitope-documentation">Documentation (in development)</a></td> <td><a href="http://www.glycoepitope.jp/epitopes/1.ttl">Single structure</a></td></tr>
 </table>
