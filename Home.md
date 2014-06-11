@@ -86,7 +86,7 @@ Monosaccharide properties and notation, including:<br/>
 - TLC, Melting Point, Optical Rotation<br/>
 - NMR data<br/>
 - Proportion of Anomeric Isomers<br/>
-</td><td><a href="http://ws.glyconavi.org/WebTool/rdf.php">Documentation (in development)</a></td> <td><a href="http://rdf.glyconavi.org/Entities/mol/N-0000-000159&amp;format=xml">Single structure</a></td></tr>
+</td><td><a href="http://ws.glyconavi.org/WebTool/rdf.php">GlycoNAVI documentation</a></td> <td><a href="http://rdf.glyconavi.org/Entities/mol/N-0000-000159&amp;format=xml">Single structure</a></td></tr>
 
    <tr><td>GlycoEpitope</td> <td>
 - Epitope: name, identifier, carbohydrate structure, species or tis-sues expressing the epitope, and other related information <br/>
