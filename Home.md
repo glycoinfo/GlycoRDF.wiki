@@ -96,4 +96,10 @@ Monosaccharide properties and notation, including:<br/>
 - Glycolipid: name, aliases, classification of the glycolipid, the sequence, carbohydrate composition, etc<br/>
 - Enzyme: enzymes involved in the synthesis and degradation of the epitope, catalysis reaction, EC number, and other gene sequence information<br/>
 </td><td><a href="https://github.com/ReneRanzinger/GlycoRDF/wiki/GlycoEpitope-documentation">Documentation (in development)</a></td> <td><a href="http://www.glycoepitope.jp/epitopes/1.ttl">Single structure</a></td></tr>
+
+   <tr><td>GlycoProtDB</td> <td>
+- <br/>
+</td><td><a href="https://github.com/ReneRanzinger/GlycoRDF/wiki/GlycoProtDB-RDF">Documentation (in development)</a></td> 
+<td><a href="http://jcggdb.jp/rcmg/gpdb/GiDetail?gproId=GPMMU00001318.rdf">Single structure</a></td></tr>
+
 </table>
