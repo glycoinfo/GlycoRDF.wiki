@@ -103,7 +103,7 @@ Monosaccharide properties and notation, including:<br/>
 - Glycopeptide (IGOT) sequence<br/>
 - Lectin<br/>
 - Tissue<br/>
-- Organism (C.elegans, Mus musculus)<br/>
+- Organism (C.elegans, Mus musculus, Homo sapiens)<br/>
 - RefSeq cross-references<br/>
 - Cross references of Protein<br/> 
 
