@@ -101,7 +101,7 @@ Monosaccharide properties and notation, including:<br/>
 - Glycoprotein sequence<br/>
 - Glycosylated Position (captured by lectin)<br/>
 - Glycopeptide (IGOT) sequence<br/>
-- Lectin<br/>
+- Lectin (SSA, WGA, RCA120, AAL, ConA, Amide80, Gal6, DAS)<br/>
 - Tissue<br/>
 - Organism (C.elegans, Mus musculus, Homo sapiens)<br/>
 - RefSeq cross-references<br/>
