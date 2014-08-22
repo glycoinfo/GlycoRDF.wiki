@@ -75,7 +75,7 @@ Monosaccharide properties and notation, including:<br/>
 - UniProt cross-references<br/>
 - Bibliographic annotation<br/>
 - Reported analytical methods<br/>
-</td><td><a href="UniCarbKB---RDF">Documentation (in development)</a></td> <td><a href="">SPARQL EndPoint and Interface (soon)</a></td></tr>
+</td><td><a href="UniCarbKB---RDF">Documentation</a></td> <td><a href="UniCarbKB EndPoint">SPARQL EndPoint and Interface (soon)</a></td></tr>
 
    <tr><td>GlycoNAVI</td> <td>
 - Glycan<br/>
