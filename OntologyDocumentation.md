@@ -3,12 +3,21 @@ The OntologyDocumentation is a little side project that was created by Rene Ranz
 
 ## Configuration file
 The configuration file controls the output in the Word file. It consists of three major sections. 
-
+**Namespaces**
+If in the Word file prefixes should be used instead of complete URIs, these prefixes need to be specified in the first section. For any base URI a prefix is defined the URI part gets replaced by prefix: during the Word file generation.
 ```xml
 <namespaces>
         <namespace prefix="glycan" uri="http://purl.jp/bio/12/glyco/glycan#" />
 </namespaces>
 ```
+**Text**
+There are only two static text fragments that are integrated into the word file. The _document_title_ will be used as title of the Word document. The _namespace_ text will be added before the namespaces table in the word file.
+```xml
+<texts>
+        <text id="document_title">GlycoRDF version 0.17</text>
+        <text id="namespace">The following RDF namespaces and prefixes will be used in the documentation.</text>
+</texts>```
+
 
 ## Start the program
 * Checkout the [OntologyDocumentation](https://github.com/ReneRanzinger/GlycoRDF/tree/master/java/OntologyDocumentation) source code from the repository.
