@@ -16,8 +16,27 @@ There are only two static text fragments that are integrated into the word file.
 <texts>
         <text id="document_title">GlycoRDF version 0.17</text>
         <text id="namespace">The following RDF namespaces and prefixes will be used in the documentation.</text>
-</texts>```
+</texts>
+```
+**Classes**
+A list of classes that should be added to the documentation. Any class not listed in the section will be ignored. For each class a numerical order in the document, the URI of the class (do not use prefix here) and a boolean flag indicating if the instances of the class should be added to the Word file has to be specified. If class to be become sub-chapter of another class (to reflect inheritance hierarchy) the correspond tag has to be a sub-tag of the parent classes tag.
+```xml
+<classes>
+        <class order="1" name="http://purl.jp/bio/12/glyco/glycan#carbohydrate_format" instances="true"/>
+        <class order="4" name="http://purl.jp/bio/12/glyco/glycan#compound" instances="true">
+            <class order="1" name="http://purl.jp/bio/12/glyco/glycan#aglycon" instances="true"/>
+        </class>
+</classes>
+```
+The Java class edu.uga.ccrc.ontology.doc.ClassHierarchyExtractor can be used to create the classes section for the complete list of all classes in an ontology. Afterwards the ordering can be adjusted, classes can be excluded or the chapter structure can be changed. 
 
+## complementary.xlsx
+This Excel file contains information about predicates that are not defined in the ontology itself but are reused from another ontology. If these predicates should be added to the documentation they need to be listed in this file.
+* Column A: URI of the domain of the predicate (do not use prefix)
+* Column B: URI of the predicate (do not use prefix)
+* Column C: URI of the range of the predicate (do not use prefix)
+* Column D: Descritption
+* Column E: Functional (yes otherwise empty)
 
 ## Start the program
 * Checkout the [OntologyDocumentation](https://github.com/ReneRanzinger/GlycoRDF/tree/master/java/OntologyDocumentation) source code from the repository.
