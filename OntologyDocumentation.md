@@ -9,10 +9,10 @@ The Word documentation file starts with the headline from the configuration file
 * Superclass
 * Instances of the class (if instances in the configuration file is set to true)
  * URI of the instance
-* * Label of the instance
-* * Description of the instance 
+ * Label of the instance
+ * Description of the instance 
 * List of predicates that have this class as domain
-  * Predicate URI
-* * Range
-* * Functional (yes or empty)
-* * Description of the predicate
+ * Predicate URI
+ * Range
+ * Functional (yes or empty)
+ * Description of the predicate
