@@ -5,9 +5,7 @@ The OntologyDocumentation is a little side project that was created by Rene Ranz
 The configuration file controls the output in the Word file. It consists of three major sections. 
 
 `<namespaces>
-
         <namespace prefix="glycan" uri="http://purl.jp/bio/12/glyco/glycan#" />
-
 </namespaces>`
 
 ## Start the program
