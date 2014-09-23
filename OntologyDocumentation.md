@@ -1,5 +1,4 @@
 # OntologyDocumentation
-[[_TOC_]]
 The OntologyDocumentation is a little side project that was created by Rene Ranzinger to auto-generate a [Word documentation file](https://github.com/ReneRanzinger/GlycoRDF/blob/master/ontology/documentation.docx) out of the information in the ontology. This generator was used for most of the ontology versions to generate the documentation. But the program code is general enough to be used for other ontologies, too.
 
 ## Start the program
