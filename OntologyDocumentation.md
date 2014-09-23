@@ -4,9 +4,11 @@ The OntologyDocumentation is a little side project that was created by Rene Ranz
 ## Configuration file
 The configuration file controls the output in the Word file. It consists of three major sections. 
 
-```<namespaces>
+```xml
+<namespaces>
         <namespace prefix="glycan" uri="http://purl.jp/bio/12/glyco/glycan#" />
-</namespaces>```
+</namespaces>
+```
 
 ## Start the program
 * Checkout the [OntologyDocumentation](https://github.com/ReneRanzinger/GlycoRDF/tree/master/java/OntologyDocumentation) source code from the repository.
