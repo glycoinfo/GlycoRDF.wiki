@@ -9,6 +9,9 @@ The OntologyDocumentation is a little side project that was created by Rene Ranz
  * Line 16: Change the name of the output file to the name you would like to use ("ontology/documentation.docx")
 * Run the java class
 
+## Configuration file
+The configuration file controls the output in the Word file. It consists of three major sections. 
+
 ## Word output format
 The Word documentation file starts with the headline from the configuration file followed by the list of namespaces defined in the configuration file in form of a table (Prefix used in the documentation and URI). For each specified in the configuration the following information is provided:
 * Name of the class as headline (label from the ontology otherwise URI)
