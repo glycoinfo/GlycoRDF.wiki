@@ -2,6 +2,12 @@
 
 GlycoRDF is a standard representation for storing Glycomcis data (glycan structures, publication information, biological source information, experimental data) in RDF. The RDF language is defined by an OWL ontology and documented in the ontology and generated WORD files. The repository also contains source code for the generation of RDF data for glycomics databases.
 
+## Publications
+
+Ranzinger R, Aoki-Kinoshita KF, Campbell MP, Kawano S, Lütteke T, Okuda S, Shinmachi D, Shikanai T, Sawaki H, Toukach P, Matsubara M, Yamada I, Narimatsu H. GlycoRDF: an ontology to standardize glycomics data in RDF. Bioinformatics. 31(6):919-925, 2015. (doi: 10.1093/bioinformatics/btu732.) (PMID: 25388145)
+
+Aoki-Kinoshita, K.F., Bolleman, J., Campbell, M., Kawano, S., Kim, J.D., Luetteke, T., Matsubara, M., Okuda, S., Ranzinger, R., Sawaki, H., Shikanai, T., Shinmachi, D., Suzuki, Y., Toukach, P., Yamada, I., Packer, N.H., and Narimatsu, H. Introducing glycomics data into the Semantic Web, J. Biomed. Semantics. 4(1):39, 2013.
+
 ## Current version of GlycoRDF
 
 Ontology: https://github.com/ReneRanzinger/GlycoRDF/blob/master/ontology/glycan.owl
