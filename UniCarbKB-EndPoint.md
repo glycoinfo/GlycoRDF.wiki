@@ -6,6 +6,6 @@ A few examples have been added to our Lodestar site:
 `http://rdf.unicarbkb.org`
 
 To run SPARQL queries directly the below endpoint is accessible:
-`http://103.29.112.169:443`
+`http://137.92.56.159:443`
 
 During the next few months we plan to RDFize more data collections and provide more example queries.
