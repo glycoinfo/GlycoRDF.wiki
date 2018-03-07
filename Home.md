@@ -8,6 +8,18 @@ Ontology: https://github.com/ReneRanzinger/GlycoRDF/blob/master/ontology/glycan.
 
 Documentation: https://github.com/ReneRanzinger/GlycoRDF/blob/master/ontology/documentation.docx
 
+## Updates to GlycoRDF
+
+Users should send an email to the following 
+* Rene Ranzinger (rene@ccrc.uga.edu)
+* Kiyoko F. Aoki-Kinoshita (kkiyoko@soka.ac.jp)
+* Issaku Yamada (issaku@noguchi.or.jp)
+* Matthew Campbell (m.campbell2@griffith.edu.au)
+
+with the following information:
+* what changes have been made to which branch
+* a date by which responses should be sent when the changes will be merged to the master branch
+
 ## Publications
 
 Ranzinger R, Aoki-Kinoshita KF, Campbell MP, Kawano S, Lütteke T, Okuda S, Shinmachi D, Shikanai T, Sawaki H, Toukach P, Matsubara M, Yamada I, Narimatsu H. GlycoRDF: an ontology to standardize glycomics data in RDF. Bioinformatics. 31(6):919-925, 2015. (doi: 10.1093/bioinformatics/btu732.) (PMID: 25388145)
