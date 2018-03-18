@@ -8,7 +8,7 @@ Ontology: https://github.com/ReneRanzinger/GlycoRDF/blob/master/ontology/glycan.
 
 Documentation: https://github.com/ReneRanzinger/GlycoRDF/blob/master/ontology/documentation.docx
 
-Online ontology visuzalization: http://www.visualdataweb.de/webvowl/#opts=[sidebar=0;doc=0;filter_disjoint=false;]#iri=https://raw.githubusercontent.com/ReneRanzinger/GlycoRDF/master/ontology/glycan.owl
+Online ontology visualization: http://www.visualdataweb.de/webvowl/#opts=[sidebar=0;doc=0;filter_disjoint=false;]#iri=https://raw.githubusercontent.com/ReneRanzinger/GlycoRDF/master/ontology/glycan.owl
 
 ## Updates to GlycoRDF
 
