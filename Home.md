@@ -42,7 +42,7 @@ The following table contains the people involved in the development of the stand
 <tr><td>Hiromichi Sawaki</td>		<td>Research Center for Medical Glycoscience, National Institute of Advanced Industrial Science and Technology</td></tr>
 <tr><td>Daisuke Shinmachi</td>		<td>Faculty of Engineering, Soka University</td></tr>
 <tr><td>Philip Toukach</td>		<td>N.D. Zelinsky Institute of Organic Chemistry</td></tr>
-<tr><td>Issaku Yamada</td>		<td>Laboratory of Glyco-organic Chemistry, The Noguchi Institute</td></tr>
+<tr><td>Issaku Yamada</td>		<td>Laboratory of Glycoinformatics, The Noguchi Institute</td></tr>
 </table>
 
 ## List of databases
