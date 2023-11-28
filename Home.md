@@ -61,7 +61,7 @@ The following table show the databases and online resources providing their glyc
 - NMR spectra,assignment, experimental conditions<br/>
 - Composition<br/>
 - Analytical methods involved
-</td><td><a href="http://csdb.glycoscience.ru/bacterial/core/help.php?db=bacterial&topic=extras#rdf">CSDB documentation</a></td> <td><a href="http://csdb.glycoscience.ru/integration/make_rdf.php?id_list=1&mode=structure&db=bacterial&format=turtle">Single structure</a><br/><br/><a href="http://csdb.glycoscience.ru/integration/bcsdb_rdf.zip">All in one archive</a></td></tr>
+</td><td><a href="http://csdb.glycoscience.ru/database/core/help.php?db=database&topic=extras#rdf">CSDB documentation</a></td> <td><a href="http://csdb.glycoscience.ru/integration/make_rdf.php?id_list=1&mode=structure&db=database&format=turtle">Single structure</a><br/><br/><a href="http://csdb.glycoscience.ru/integration/csdb_rdf.zip">All in one archive</a></td></tr>
 
   <tr><td>GlycomeDB</td> <td>
 - Glycan<br/>
