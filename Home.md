@@ -63,17 +63,6 @@ The following table show the databases and online resources providing their glyc
 - Analytical methods involved
 </td><td><a href="http://csdb.glycoscience.ru/database/core/help.php?db=database&topic=extras#rdf">CSDB documentation</a></td> <td><a href="http://csdb.glycoscience.ru/integration/make_rdf.php?id_list=1&mode=structure&db=database&format=turtle">Single structure</a><br/><br/><a href="http://csdb.glycoscience.ru/integration/csdb_rdf.zip">All in one archive</a></td></tr>
 
-  <tr><td>GlycomeDB</td> <td>
-- Glycan<br/>
-- Sequence (GlycoCT, GlydeII, LINUCS, CarbBank)<br/>
-- Image (cfg, oxford, iupac) in png and svg<br/>
-- Cross references<br/>
-- Biological annotation (taxon)<br/>
-- Composition
-</td><td><a href="https://github.com/ReneRanzinger/GlycoRDF/wiki/GlycomeDB-documentation">GlycomeDB documentation</a></td> <td><a href="http://rdf.glycome-db.org/glycan/13">Single structure</a><br/><br/>
-<a href="http://glycome-db.org/downloads/glycomedb.rdf.zip">All in one archive</a>
-</td></tr>
-
   <tr><td>MonosaccharideDB</td> <td>
 Monosaccharide properties and notation, including:<br/>
 - Size<br/>
